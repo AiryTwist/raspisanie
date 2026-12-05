@@ -1,0 +1,3224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//raspisanie//herzen//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ОВП-1 · Расписание
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9a3dad68b5ebc7d72da5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261106T094000
+DTEND;TZID=Europe/Moscow:20261106T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:198655f7b9f0594aa60e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261106T112000
+DTEND;TZID=Europe/Moscow:20261106T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:2b0cff0d51f87fa4d09e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261106T133000
+DTEND;TZID=Europe/Moscow:20261106T150000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:83fe387318b84ede3c38@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261106T151000
+DTEND;TZID=Europe/Moscow:20261106T164000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:30b80a56385dd3445e4c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261107T133000
+DTEND;TZID=Europe/Moscow:20261107T150000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb46b4f78d4b27390ea@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261107T151000
+DTEND;TZID=Europe/Moscow:20261107T164000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6cf0dea5f15f52737bc7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261109T080000
+DTEND;TZID=Europe/Moscow:20261109T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:eb770619e0aace6a7856@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261109T112000
+DTEND;TZID=Europe/Moscow:20261109T122500
+SUMMARY:‼️ Коммуникативные технологии в пр
+ офессиональной деятельности педагога б
+ езопасности жизнедеятельности (Зачёт (у
+ стно))
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=42179
+END:VEVENT
+BEGIN:VEVENT
+UID:d4178c78a39a7e688e0f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261110T112000
+DTEND;TZID=Europe/Moscow:20261110T125000
+SUMMARY:Методы исследовательской и проектн
+ ой деятельности (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19995
+END:VEVENT
+BEGIN:VEVENT
+UID:af6e8a41abf8b6563fbe@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261110T133000
+DTEND;TZID=Europe/Moscow:20261110T150000
+SUMMARY:Методы исследовательской и проектн
+ ой деятельности (Практика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19995
+END:VEVENT
+BEGIN:VEVENT
+UID:c844d5c4ced984637484@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261110T151000
+DTEND;TZID=Europe/Moscow:20261110T164000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:74d5a7caceb255c90923@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261110T165000
+DTEND;TZID=Europe/Moscow:20261110T182000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:1087d4b96d4f95f737b6@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261111T080000
+DTEND;TZID=Europe/Moscow:20261111T105500
+SUMMARY:‼️ Современные основы обучения (За
+ чёт с оценкой (устно))
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19175
+END:VEVENT
+BEGIN:VEVENT
+UID:dae9b86170cdb407cac3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261111T112000
+DTEND;TZID=Europe/Moscow:20261111T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:763d68ff48d4aba2537f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261111T133000
+DTEND;TZID=Europe/Moscow:20261111T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:199632f93ee8835394fe@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261111T151000
+DTEND;TZID=Europe/Moscow:20261111T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2758d1a61f2bbcb2eadf@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261113T094000
+DTEND;TZID=Europe/Moscow:20261113T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7e569d9635fa803375@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261113T112000
+DTEND;TZID=Europe/Moscow:20261113T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:971d3415f0b3d328515d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261113T133000
+DTEND;TZID=Europe/Moscow:20261113T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:18385cab7eb406406579@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261113T151000
+DTEND;TZID=Europe/Moscow:20261113T164000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:b55c03933885ef2acee1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261114T094000
+DTEND;TZID=Europe/Moscow:20261114T111000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1e90c2704a4d8f778ee8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261114T112000
+DTEND;TZID=Europe/Moscow:20261114T125000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:adb69bc497b7ace6ea14@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261116T080000
+DTEND;TZID=Europe/Moscow:20261116T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:d1543245f5fd80c2c9c1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261116T094000
+DTEND;TZID=Europe/Moscow:20261116T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:a07f8c0784d439e0bc36@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261116T112000
+DTEND;TZID=Europe/Moscow:20261116T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:e6301c425b2b34533272@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261116T151000
+DTEND;TZID=Europe/Moscow:20261116T164000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1bfacb3dd131730990@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261117T112000
+DTEND;TZID=Europe/Moscow:20261117T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:06d335ec1e7c0d1b4870@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261117T133000
+DTEND;TZID=Europe/Moscow:20261117T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:359d4b0edc0cb911d229@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261117T151000
+DTEND;TZID=Europe/Moscow:20261117T164000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:281c38e40a777338c0d1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261117T165000
+DTEND;TZID=Europe/Moscow:20261117T182000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:aeb61708ef086bd5512b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261118T080000
+DTEND;TZID=Europe/Moscow:20261118T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:38124e411f8a8434d6ea@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261118T094000
+DTEND;TZID=Europe/Moscow:20261118T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:fb080d1ba2a3f1c0dbca@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261118T112000
+DTEND;TZID=Europe/Moscow:20261118T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:65a11910d28aebb5a85b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261118T133000
+DTEND;TZID=Europe/Moscow:20261118T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:11f8b5724782711b204f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261120T094000
+DTEND;TZID=Europe/Moscow:20261120T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5c5b0a8ef1861dabe1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261120T112000
+DTEND;TZID=Europe/Moscow:20261120T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:9499eac7d206196e4a4c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261120T133000
+DTEND;TZID=Europe/Moscow:20261120T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:b9a2ff4eb81719725b6f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261120T151000
+DTEND;TZID=Europe/Moscow:20261120T161500
+SUMMARY:‼️ Методы исследовательской и прое
+ ктной деятельности (Зачёт (устно))
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19995
+END:VEVENT
+BEGIN:VEVENT
+UID:8787e92504faa7031433@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261121T094000
+DTEND;TZID=Europe/Moscow:20261121T111000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e3f4a03650df34de2344@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261121T112000
+DTEND;TZID=Europe/Moscow:20261121T125000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:596a5dcea9497157707a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261121T133000
+DTEND;TZID=Europe/Moscow:20261121T150000
+SUMMARY:Инклюзивное образование детей с огр
+ аниченными возможностями здоровья (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b476bca19304cba271@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261123T080000
+DTEND;TZID=Europe/Moscow:20261123T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:bb6835ad2e992d644d6b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261123T094000
+DTEND;TZID=Europe/Moscow:20261123T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:1a886703c0683b18cacd@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261123T112000
+DTEND;TZID=Europe/Moscow:20261123T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b0a065ee837b939e82@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261123T133000
+DTEND;TZID=Europe/Moscow:20261123T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:57ce1c8835b687c18a80@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261123T151000
+DTEND;TZID=Europe/Moscow:20261123T164000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:f5ec19be0b105210c6ce@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261124T080000
+DTEND;TZID=Europe/Moscow:20261124T093000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:e18db07d8e1e328b1bb7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261124T094000
+DTEND;TZID=Europe/Moscow:20261124T111000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:c24b64b5d47655af0933@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261124T112000
+DTEND;TZID=Europe/Moscow:20261124T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5c6b1fe23a2ebd748cea@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261124T133000
+DTEND;TZID=Europe/Moscow:20261124T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5f3ce583fd12cf56119e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261125T080000
+DTEND;TZID=Europe/Moscow:20261125T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:a2eb4eef68e9b2b62f96@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261125T094000
+DTEND;TZID=Europe/Moscow:20261125T111000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:a02d0a16e5e774c05c80@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261125T112000
+DTEND;TZID=Europe/Moscow:20261125T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1068c05b2c4ed5f2697b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261125T133000
+DTEND;TZID=Europe/Moscow:20261125T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0f171defa02c68063f89@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261127T094000
+DTEND;TZID=Europe/Moscow:20261127T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1f386c12f78c8ca16ba9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261127T112000
+DTEND;TZID=Europe/Moscow:20261127T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:76d24cfa6df00f20d1da@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261127T133000
+DTEND;TZID=Europe/Moscow:20261127T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b329f08423529a4f4041@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261127T151000
+DTEND;TZID=Europe/Moscow:20261127T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:cf530ce7c949f943e20c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261128T112000
+DTEND;TZID=Europe/Moscow:20261128T125000
+SUMMARY:Факультатив: Обеспечение порядка пр
+ и проведении массовых мероприятий (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 73\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:40bf4abd869f053b5da3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261128T133000
+DTEND;TZID=Europe/Moscow:20261128T150000
+SUMMARY:Факультатив: Обеспечение порядка пр
+ и проведении массовых мероприятий (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 73\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:7a63b56929e2daffa572@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261128T151000
+DTEND;TZID=Europe/Moscow:20261128T161500
+SUMMARY:‼️ Факультатив: Обеспечение порядк
+ а при проведении массовых мероприятий (
+ Зачёт (устно))
+LOCATION:корп. 29\, ауд. 73\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:87f874928f659ce1eb2a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261130T080000
+DTEND;TZID=Europe/Moscow:20261130T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6270437fc4fcdc4a46c6@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261130T094000
+DTEND;TZID=Europe/Moscow:20261130T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:a147637ffb50d8b803e9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261130T112000
+DTEND;TZID=Europe/Moscow:20261130T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:002bb81e2e443c586c7e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261130T133000
+DTEND;TZID=Europe/Moscow:20261130T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:77ec242d07e33c8d8aca@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261130T151000
+DTEND;TZID=Europe/Moscow:20261130T164000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:08632619a7a11514241a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261201T080000
+DTEND;TZID=Europe/Moscow:20261201T093000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:6e664e9b79cf938c2da1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261201T094000
+DTEND;TZID=Europe/Moscow:20261201T111000
+SUMMARY:Безопасность жизнедеятельности на 
+ дороге и в общественном транспорте (Пра
+ ктика)
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:5985ff3626663cb6b9fd@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261201T112000
+DTEND;TZID=Europe/Moscow:20261201T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ff2985c1aa47c9fe26ed@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261201T133000
+DTEND;TZID=Europe/Moscow:20261201T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:414073cbdc23a83c9d37@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261202T080000
+DTEND;TZID=Europe/Moscow:20261202T093000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:28b2e981119fd56d0488@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261202T094000
+DTEND;TZID=Europe/Moscow:20261202T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9c20afd3be02aaf94757@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261202T112000
+DTEND;TZID=Europe/Moscow:20261202T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9c0bbb3e42bc9fc57f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261202T133000
+DTEND;TZID=Europe/Moscow:20261202T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:82f7ff0a1bb0cd8834a8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261204T094000
+DTEND;TZID=Europe/Moscow:20261204T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e52d73f4f38ef47713f7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261204T112000
+DTEND;TZID=Europe/Moscow:20261204T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:15b01aca763489656c19@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261204T133000
+DTEND;TZID=Europe/Moscow:20261204T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d59d06ce8bc678bac6bf@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261204T151000
+DTEND;TZID=Europe/Moscow:20261204T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:34fadd844883842ef848@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261207T080000
+DTEND;TZID=Europe/Moscow:20261207T093000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:d5ef0b5fbf701048e002@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261207T094000
+DTEND;TZID=Europe/Moscow:20261207T111000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ad73fc5b520fa6ad55@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261207T112000
+DTEND;TZID=Europe/Moscow:20261207T125000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:006d06ec4e934993dd16@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261207T133000
+DTEND;TZID=Europe/Moscow:20261207T150000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2353f4cbbb6f3e9a09@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261208T112000
+DTEND;TZID=Europe/Moscow:20261208T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea600aead453371e5da@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261208T133000
+DTEND;TZID=Europe/Moscow:20261208T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:4961ec49bbc544822c06@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261208T151000
+DTEND;TZID=Europe/Moscow:20261208T164000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:7f3050ae0d42133b8fc8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261208T165000
+DTEND;TZID=Europe/Moscow:20261208T175500
+SUMMARY:‼️ Безопасность жизнедеятельности
+  на дороге и в общественном транспорте (
+ Зачёт (устно))
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19925
+END:VEVENT
+BEGIN:VEVENT
+UID:a106f1d1264406e1e132@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261209T080000
+DTEND;TZID=Europe/Moscow:20261209T093000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:772ec2ed5cb1c1471191@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261209T094000
+DTEND;TZID=Europe/Moscow:20261209T111000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:4855f9adf1851fc19bca@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261211T094000
+DTEND;TZID=Europe/Moscow:20261211T111000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:34ff10c9658b1d87fd4c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261211T112000
+DTEND;TZID=Europe/Moscow:20261211T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:fceaeaf985e94d6d24c0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261211T133000
+DTEND;TZID=Europe/Moscow:20261211T150000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:436a06028a3c03410f72@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261211T151000
+DTEND;TZID=Europe/Moscow:20261211T164000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:70970b571e7e817c9035@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261214T151000
+DTEND;TZID=Europe/Moscow:20261214T164000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:09ddcd9ef6aa2263c3f5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261214T165000
+DTEND;TZID=Europe/Moscow:20261214T182000
+SUMMARY:Учебная практика (технологическая (
+ проектно-технологическая)) (Практика)
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:84dc82474c383441a8de@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261215T112000
+DTEND;TZID=Europe/Moscow:20261215T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:15c87ac35edfe58c5961@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261215T133000
+DTEND;TZID=Europe/Moscow:20261215T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:420778729135ef2f6c4f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261215T151000
+DTEND;TZID=Europe/Moscow:20261215T164000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1afab2344dd273ba52f2@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261216T080000
+DTEND;TZID=Europe/Moscow:20261216T093000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:70febb659bb694308fe2@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261216T094000
+DTEND;TZID=Europe/Moscow:20261216T111000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:45c21e4812bb9510dc6d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261216T112000
+DTEND;TZID=Europe/Moscow:20261216T122000
+SUMMARY:‼️ Учебная практика (технологическ
+ ая (проектно-технологическая)) (Зачёт с о
+ ценкой (устно))
+LOCATION:корп. 29\, ауд. 67\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:45c21e4812bb9510dc6d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261216T112000
+DTEND;TZID=Europe/Moscow:20261216T132000
+SUMMARY:‼️ Учебная практика (технологическ
+ ая (проектно-технологическая)) (Зачёт с о
+ ценкой (устно))
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=29123
+END:VEVENT
+BEGIN:VEVENT
+UID:233d532a7e97bfe73cc1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261218T112000
+DTEND;TZID=Europe/Moscow:20261218T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a2f7c682b4dddce0a0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261218T133000
+DTEND;TZID=Europe/Moscow:20261218T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1b8ef7fe29a90fb91ef0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261218T151000
+DTEND;TZID=Europe/Moscow:20261218T164000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:55f1f420d075ff21c417@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261222T112000
+DTEND;TZID=Europe/Moscow:20261222T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:67da385d6315d12cfd08@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261222T133000
+DTEND;TZID=Europe/Moscow:20261222T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:02887184a2a093420f4f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261222T151000
+DTEND;TZID=Europe/Moscow:20261222T164000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 70\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c0c45b4ea62667157500@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261222T165000
+DTEND;TZID=Europe/Moscow:20261222T185000
+SUMMARY:‼️ Инклюзивное образование детей с
+  ограниченными возможностями здоровья (
+ Зачёт (письменно))
+LOCATION:корп. 29\, ауд. 71\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c0048599ff1588f7a7c9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261223T080000
+DTEND;TZID=Europe/Moscow:20261223T093000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:8637eb2837ae0d3b42cd@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261223T094000
+DTEND;TZID=Europe/Moscow:20261223T111000
+SUMMARY:Решение педагогических задач (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:549b77add2d5729ba707@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261225T094000
+DTEND;TZID=Europe/Moscow:20261225T111000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b536fc89012668a46c64@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261225T112000
+DTEND;TZID=Europe/Moscow:20261225T125000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2596bd0e94eec777f7c1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261225T133000
+DTEND;TZID=Europe/Moscow:20261225T150000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a48fe7f335ca2a6d9b06@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20261229T133000
+DTEND;TZID=Europe/Moscow:20261229T143000
+SUMMARY:Решение педагогических задач (Консу
+ льтация)
+LOCATION:
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:84507914348aec51fc1b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270109T143000
+DTEND;TZID=Europe/Moscow:20270109T184500
+SUMMARY:‼️ Решение педагогических задач (Э
+ кзамен (устно))
+LOCATION:
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=19998
+END:VEVENT
+BEGIN:VEVENT
+UID:dcb06b5d9fbec0eab594@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270111T112000
+DTEND;TZID=Europe/Moscow:20270111T122000
+SUMMARY:Основы военного дела: основы инжене
+ рного обеспечения\; основы тактики обще
+ войсковых подразделений (Консультация)
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+UID:44a9f42f0e7101d7ca22@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270113T110000
+DTEND;TZID=Europe/Moscow:20270113T151500
+SUMMARY:‼️ Основы военного дела: основы инж
+ енерного обеспечения\; основы тактики о
+ бщевойсковых подразделений (Экзамен (ус
+ тно))
+LOCATION:
+END:VEVENT
+BEGIN:VEVENT
+UID:d55313b6d16e1e2ed186@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270203T080000
+DTEND;TZID=Europe/Moscow:20270203T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:cfe5db862fd6bf531dc4@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270203T094000
+DTEND;TZID=Europe/Moscow:20270203T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c3175f58f58c13104886@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270203T112000
+DTEND;TZID=Europe/Moscow:20270203T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb34f2fd4af9ff32fc6@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270204T094000
+DTEND;TZID=Europe/Moscow:20270204T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b3c2f8095500da7efe@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270204T112000
+DTEND;TZID=Europe/Moscow:20270204T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8e42364f175e783428bb@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270204T133000
+DTEND;TZID=Europe/Moscow:20270204T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:714fbddf72b266b92f6a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270204T151000
+DTEND;TZID=Europe/Moscow:20270204T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:88ba3b716d0e6bd1a2aa@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270206T094000
+DTEND;TZID=Europe/Moscow:20270206T111000
+SUMMARY:Гигиена детей и подростков (Лекция)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a333a795f4fa67a52c6f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270206T112000
+DTEND;TZID=Europe/Moscow:20270206T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:47bc146c44aee7c02462@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270206T133000
+DTEND;TZID=Europe/Moscow:20270206T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:00033f7a8075fccd4d16@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270206T151000
+DTEND;TZID=Europe/Moscow:20270206T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8d582a240c647d4d2537@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270208T112000
+DTEND;TZID=Europe/Moscow:20270208T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:cfb5caeff9ac06755335@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270208T133000
+DTEND;TZID=Europe/Moscow:20270208T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:0205adc4e96737483445@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270208T151000
+DTEND;TZID=Europe/Moscow:20270208T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:222ed6b79d8c62d9eaae@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270210T080000
+DTEND;TZID=Europe/Moscow:20270210T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:81691ff051de2b977627@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270210T094000
+DTEND;TZID=Europe/Moscow:20270210T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:407f5ad3c082cd5d6e57@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270211T094000
+DTEND;TZID=Europe/Moscow:20270211T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5a61016c8c45ad35c947@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270211T112000
+DTEND;TZID=Europe/Moscow:20270211T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:236aaa8d07805fbe3109@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270211T133000
+DTEND;TZID=Europe/Moscow:20270211T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0e4e551131521c2afa@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270211T151000
+DTEND;TZID=Europe/Moscow:20270211T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:65957e680899702989e8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270213T094000
+DTEND;TZID=Europe/Moscow:20270213T111000
+SUMMARY:Гигиена детей и подростков (Лекция)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:21a684f24f30d158ef00@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270213T112000
+DTEND;TZID=Europe/Moscow:20270213T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0f65b9b7b32d69929beb@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270213T133000
+DTEND;TZID=Europe/Moscow:20270213T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb4ea96465756fd1983@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270213T151000
+DTEND;TZID=Europe/Moscow:20270213T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3577a3494d5f5908f0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270215T112000
+DTEND;TZID=Europe/Moscow:20270215T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:8d84bd127de74719f4f0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270215T133000
+DTEND;TZID=Europe/Moscow:20270215T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:8d99d3d0033a22a0fcb5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270215T151000
+DTEND;TZID=Europe/Moscow:20270215T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:180a2a88eaceb889892a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270217T080000
+DTEND;TZID=Europe/Moscow:20270217T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ede2cbcf357eb89183ac@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270217T094000
+DTEND;TZID=Europe/Moscow:20270217T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6ec1005d942da1ef3544@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270218T094000
+DTEND;TZID=Europe/Moscow:20270218T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b6998265f331a81d34@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270218T112000
+DTEND;TZID=Europe/Moscow:20270218T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8032a607b16d068cfa@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270218T133000
+DTEND;TZID=Europe/Moscow:20270218T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9a8c69840933a0707272@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270218T151000
+DTEND;TZID=Europe/Moscow:20270218T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f1063ee2d78f3486763f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270220T094000
+DTEND;TZID=Europe/Moscow:20270220T111000
+SUMMARY:Гигиена детей и подростков (Лекция)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2cd12feba1ccf43246@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270220T112000
+DTEND;TZID=Europe/Moscow:20270220T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6009c9ab2b976a03ea98@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270220T133000
+DTEND;TZID=Europe/Moscow:20270220T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f0a6642b3a8efd4bdc26@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270220T151000
+DTEND;TZID=Europe/Moscow:20270220T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e229dbd9d0f7d5a035be@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270222T112000
+DTEND;TZID=Europe/Moscow:20270222T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ed511b0ffa18c615c2@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270222T133000
+DTEND;TZID=Europe/Moscow:20270222T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:d3121d1c37d6cc336573@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270222T151000
+DTEND;TZID=Europe/Moscow:20270222T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:7c66673caaae1aba08b0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270224T080000
+DTEND;TZID=Europe/Moscow:20270224T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9e648622ff71f2d23aa4@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270224T094000
+DTEND;TZID=Europe/Moscow:20270224T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:502333ad3fd8ebab43ac@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270225T094000
+DTEND;TZID=Europe/Moscow:20270225T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1a8aaf83f2525bf80398@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270225T112000
+DTEND;TZID=Europe/Moscow:20270225T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:28447c99915eb01ccc46@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270225T133000
+DTEND;TZID=Europe/Moscow:20270225T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:90db7ca4329fac5799a7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270225T151000
+DTEND;TZID=Europe/Moscow:20270225T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:535924902e356e98c52a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270227T094000
+DTEND;TZID=Europe/Moscow:20270227T111000
+SUMMARY:Гигиена детей и подростков (Лекция)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b53e34ff1e39a3f7b7c3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270227T112000
+DTEND;TZID=Europe/Moscow:20270227T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:27a8890a25e52ca935cc@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270227T133000
+DTEND;TZID=Europe/Moscow:20270227T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0a64d8726fd1a45ea7b9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270227T151000
+DTEND;TZID=Europe/Moscow:20270227T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8a79056a8ef2ecb4df17@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270301T112000
+DTEND;TZID=Europe/Moscow:20270301T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:66dd460401ca650d2c45@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270301T133000
+DTEND;TZID=Europe/Moscow:20270301T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2ada94ba6ef6ccc57f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270301T151000
+DTEND;TZID=Europe/Moscow:20270301T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:4c0cb57d825cab068bd4@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270303T080000
+DTEND;TZID=Europe/Moscow:20270303T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d1bb9f564bb757e42c8b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270303T094000
+DTEND;TZID=Europe/Moscow:20270303T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:4f08e89d3d30b50bbeee@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270304T094000
+DTEND;TZID=Europe/Moscow:20270304T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ff13bff1d6921690740d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270304T112000
+DTEND;TZID=Europe/Moscow:20270304T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b1b179d5a53ca488d025@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270304T133000
+DTEND;TZID=Europe/Moscow:20270304T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9e2ee1a991a23905a7f9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270304T151000
+DTEND;TZID=Europe/Moscow:20270304T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e61da99d303273a4af@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270306T094000
+DTEND;TZID=Europe/Moscow:20270306T111000
+SUMMARY:Гигиена детей и подростков (Лекция)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef9dd449633cb1e1579@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270306T112000
+DTEND;TZID=Europe/Moscow:20270306T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9572ac2710d67ef4bf99@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270306T133000
+DTEND;TZID=Europe/Moscow:20270306T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a977e81faee047c2478a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270306T151000
+DTEND;TZID=Europe/Moscow:20270306T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e41778aef61ceb3612bc@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270310T080000
+DTEND;TZID=Europe/Moscow:20270310T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5641fac3867a2cfd95e3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270310T094000
+DTEND;TZID=Europe/Moscow:20270310T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:11684699800a9c24e43f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270311T094000
+DTEND;TZID=Europe/Moscow:20270311T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ae8ea079f0ddd7590b1d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270311T112000
+DTEND;TZID=Europe/Moscow:20270311T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e6097089e3903d514718@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270311T133000
+DTEND;TZID=Europe/Moscow:20270311T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0924b16c686274f2e0bb@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270311T151000
+DTEND;TZID=Europe/Moscow:20270311T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:3f5d1bb98b36884f0d88@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270313T094000
+DTEND;TZID=Europe/Moscow:20270313T111000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:aee666da885643ee3da3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270313T112000
+DTEND;TZID=Europe/Moscow:20270313T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:48f599c02fc03eaa9359@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270313T133000
+DTEND;TZID=Europe/Moscow:20270313T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:99273c34e2df8c9208fd@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270313T151000
+DTEND;TZID=Europe/Moscow:20270313T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0d03578bdc135a16e515@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270315T112000
+DTEND;TZID=Europe/Moscow:20270315T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:c1026bb07839d61d0abf@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270315T133000
+DTEND;TZID=Europe/Moscow:20270315T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:ead5b78a1bbeba6fa677@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270315T151000
+DTEND;TZID=Europe/Moscow:20270315T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:ff395c5b8e6baad02d99@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270317T080000
+DTEND;TZID=Europe/Moscow:20270317T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ae6a33b19ac7faca2fe3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270317T094000
+DTEND;TZID=Europe/Moscow:20270317T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4b226bad8c20075179@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270318T094000
+DTEND;TZID=Europe/Moscow:20270318T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:daa697dbb798fdafbd93@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270318T112000
+DTEND;TZID=Europe/Moscow:20270318T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2f4c9b5e0d581870bab6@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270318T133000
+DTEND;TZID=Europe/Moscow:20270318T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:917aa99c99a3f996786a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270318T151000
+DTEND;TZID=Europe/Moscow:20270318T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:20c56d5aae06ab36c5a4@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270320T094000
+DTEND;TZID=Europe/Moscow:20270320T111000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c37d0ba54ec62683a3ed@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270320T112000
+DTEND;TZID=Europe/Moscow:20270320T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b8085d5dc047c9d40bb8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270320T133000
+DTEND;TZID=Europe/Moscow:20270320T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d52bdade934efe3c62ad@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270320T151000
+DTEND;TZID=Europe/Moscow:20270320T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:adc2775940e387dc00eb@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270322T112000
+DTEND;TZID=Europe/Moscow:20270322T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:40ecd20e1ad5b812281a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270322T133000
+DTEND;TZID=Europe/Moscow:20270322T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:1dbabc399586dade8bb5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270322T151000
+DTEND;TZID=Europe/Moscow:20270322T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:e039045b63391cd363a0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270324T080000
+DTEND;TZID=Europe/Moscow:20270324T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f665edeea0dd23817cdf@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270324T094000
+DTEND;TZID=Europe/Moscow:20270324T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f8d7f5d6f345fcc49095@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270325T094000
+DTEND;TZID=Europe/Moscow:20270325T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2303de6d035b74e49d81@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270325T112000
+DTEND;TZID=Europe/Moscow:20270325T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:97336ccc1fc4d879b4e0@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270325T133000
+DTEND;TZID=Europe/Moscow:20270325T150000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:85d6659a7c303aac253f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270325T151000
+DTEND;TZID=Europe/Moscow:20270325T164000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:4fef767dd7c8ccff6616@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270327T094000
+DTEND;TZID=Europe/Moscow:20270327T111000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:630f8bc2cac03eecdff1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270327T112000
+DTEND;TZID=Europe/Moscow:20270327T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:914300fe4858c6f889c9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270327T133000
+DTEND;TZID=Europe/Moscow:20270327T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:cbd20f19ba7abd70b6d9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270327T151000
+DTEND;TZID=Europe/Moscow:20270327T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f58d424ad464825401ee@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270329T112000
+DTEND;TZID=Europe/Moscow:20270329T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c9b12756a8d95a105d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270329T133000
+DTEND;TZID=Europe/Moscow:20270329T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:187f0553c1162ed6b12a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270329T151000
+DTEND;TZID=Europe/Moscow:20270329T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:5c14a59c3889d2d29e06@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270331T080000
+DTEND;TZID=Europe/Moscow:20270331T093000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:da337f86c06abef7151b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270331T094000
+DTEND;TZID=Europe/Moscow:20270331T111000
+SUMMARY:Проектирование дополнительных обра
+ зовательных программ по БЖ и основам во
+ енного дела (Практика)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:dda9ee66bc8dceee6dc5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270401T094000
+DTEND;TZID=Europe/Moscow:20270401T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:36666cf97daa54de9102@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270401T112000
+DTEND;TZID=Europe/Moscow:20270401T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f4a62a83e6d7d971dc54@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270401T133000
+DTEND;TZID=Europe/Moscow:20270401T150000
+SUMMARY:Основы здорового образа жизни (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba044a42b974c90c88@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270401T151000
+DTEND;TZID=Europe/Moscow:20270401T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a397ebbcbcea4e624b86@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270403T094000
+DTEND;TZID=Europe/Moscow:20270403T111000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1d006c869fdeb876bd33@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270403T112000
+DTEND;TZID=Europe/Moscow:20270403T125000
+SUMMARY:Гигиена детей и подростков (Практик
+ а)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e295778662ffb1687c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270403T133000
+DTEND;TZID=Europe/Moscow:20270403T150000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:38c1806ecb0605d71966@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270403T151000
+DTEND;TZID=Europe/Moscow:20270403T164000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2931ea9dfc7371ec57@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270405T112000
+DTEND;TZID=Europe/Moscow:20270405T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:fde07617ec219de6230e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270405T133000
+DTEND;TZID=Europe/Moscow:20270405T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:d7aa65944b2fa3f92386@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270405T151000
+DTEND;TZID=Europe/Moscow:20270405T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0872e41ed3d20e5c6e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270407T080000
+DTEND;TZID=Europe/Moscow:20270407T093000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:25f1827dcb7814b4fd38@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270407T094000
+DTEND;TZID=Europe/Moscow:20270407T111000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4ac3594d66d53e6ff8@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270407T112000
+DTEND;TZID=Europe/Moscow:20270407T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:83e081a354ed378cf738@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270407T133000
+DTEND;TZID=Europe/Moscow:20270407T150000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b0e56fa30f88448a840b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270408T094000
+DTEND;TZID=Europe/Moscow:20270408T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d3fb587bd34b5671a883@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270408T112000
+DTEND;TZID=Europe/Moscow:20270408T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0587688e9d9796da9b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270408T133000
+DTEND;TZID=Europe/Moscow:20270408T150000
+SUMMARY:Основы здорового образа жизни (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6b5110b5cb002779b517@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270408T151000
+DTEND;TZID=Europe/Moscow:20270408T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2daf2213d72659fb8e4c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270410T094000
+DTEND;TZID=Europe/Moscow:20270410T111000
+SUMMARY:Основы пожарной безопасности (Лекци
+ я)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:e7856efe2dc7ca750ff7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270410T112000
+DTEND;TZID=Europe/Moscow:20270410T125000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ad601173e927aa5b7d0c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270410T133000
+DTEND;TZID=Europe/Moscow:20270410T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:fe3bc34783aeb4e93f30@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270410T151000
+DTEND;TZID=Europe/Moscow:20270410T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:070dd16a60072239af1b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270412T112000
+DTEND;TZID=Europe/Moscow:20270412T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6af8d5e33383d1db2b4e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270412T133000
+DTEND;TZID=Europe/Moscow:20270412T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:8f181bf4e48ba368146f@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270412T151000
+DTEND;TZID=Europe/Moscow:20270412T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:86a750035ebcb2ef3531@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270414T080000
+DTEND;TZID=Europe/Moscow:20270414T093000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:80138e908bf64e7ef5fa@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270414T094000
+DTEND;TZID=Europe/Moscow:20270414T111000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ac0ce6e53824869e2430@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270414T112000
+DTEND;TZID=Europe/Moscow:20270414T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5568a2ab3e27510061c5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270414T133000
+DTEND;TZID=Europe/Moscow:20270414T150000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d121656cd08dec8e3106@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270415T112000
+DTEND;TZID=Europe/Moscow:20270415T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:fa053aaa21e81b385d97@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270415T133000
+DTEND;TZID=Europe/Moscow:20270415T150000
+SUMMARY:Основы здорового образа жизни (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ca269906d5f7c0651c98@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270415T151000
+DTEND;TZID=Europe/Moscow:20270415T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5460aa622462268a7d55@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270417T094000
+DTEND;TZID=Europe/Moscow:20270417T111000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:3a3c9fc429d7c9d3c75a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270417T112000
+DTEND;TZID=Europe/Moscow:20270417T125000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:87b3848c2c5beffbbcd2@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270417T133000
+DTEND;TZID=Europe/Moscow:20270417T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:f13b64e0ec554d3c7301@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270417T151000
+DTEND;TZID=Europe/Moscow:20270417T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:1b840efafa1ebe132190@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270419T112000
+DTEND;TZID=Europe/Moscow:20270419T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd5f677ae3360c0f6c6@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270419T133000
+DTEND;TZID=Europe/Moscow:20270419T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Лекция)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:d0056bb0ab70488e5b9a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270419T151000
+DTEND;TZID=Europe/Moscow:20270419T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:4425433c51d71586f40c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270421T080000
+DTEND;TZID=Europe/Moscow:20270421T093000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:cb123bdd487670e9d48a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270421T094000
+DTEND;TZID=Europe/Moscow:20270421T111000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:812ce41ddfdbe6861883@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270421T112000
+DTEND;TZID=Europe/Moscow:20270421T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:4b081cdfa3ba819e0d0b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270421T133000
+DTEND;TZID=Europe/Moscow:20270421T150000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5d0f12e41e7ef5c95e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270422T094000
+DTEND;TZID=Europe/Moscow:20270422T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:183adccbd73915c90a4b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270422T112000
+DTEND;TZID=Europe/Moscow:20270422T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:2077e0ee42120535214b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270422T133000
+DTEND;TZID=Europe/Moscow:20270422T150000
+SUMMARY:Основы здорового образа жизни (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:53e43e98590280e272b1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270422T151000
+DTEND;TZID=Europe/Moscow:20270422T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:997a3a9454bf8ae56b90@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270424T094000
+DTEND;TZID=Europe/Moscow:20270424T111000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:80f12a5c639ae45fb9ad@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270424T112000
+DTEND;TZID=Europe/Moscow:20270424T125000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:cbb2450f755d8b8cab36@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270424T133000
+DTEND;TZID=Europe/Moscow:20270424T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:84f0a1b3d6385f702648@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270424T151000
+DTEND;TZID=Europe/Moscow:20270424T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:de8f738d0bb2a57d389e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270426T112000
+DTEND;TZID=Europe/Moscow:20270426T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:4ca7d84f76b95623ddc9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270426T133000
+DTEND;TZID=Europe/Moscow:20270426T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:6e7d07b6f27192621e49@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270426T151000
+DTEND;TZID=Europe/Moscow:20270426T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:9dfd2c2c156c0d364bdf@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270428T094000
+DTEND;TZID=Europe/Moscow:20270428T111000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лекция)
+LOCATION:корп. 29\, ауд. 58\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d060d77fd05d2c10ab64@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270428T112000
+DTEND;TZID=Europe/Moscow:20270428T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:be880e41cc92acd74ba1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270428T133000
+DTEND;TZID=Europe/Moscow:20270428T150000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec7894bffd34309e250@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270429T094000
+DTEND;TZID=Europe/Moscow:20270429T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1474d569b0a8a77e3b7a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270429T112000
+DTEND;TZID=Europe/Moscow:20270429T125000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8abd57652579b6a94adc@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270429T133000
+DTEND;TZID=Europe/Moscow:20270429T150000
+SUMMARY:Основы здорового образа жизни (Лекц
+ ия)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ce629f6717d82de8d18a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270429T151000
+DTEND;TZID=Europe/Moscow:20270429T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b588bee7536afde0c787@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270503T112000
+DTEND;TZID=Europe/Moscow:20270503T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6930dc52097b4b36c941@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270503T133000
+DTEND;TZID=Europe/Moscow:20270503T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:1eac29fbe20b25cd1312@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270503T151000
+DTEND;TZID=Europe/Moscow:20270503T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:5c4f3bdc13f445efd16e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270505T112000
+DTEND;TZID=Europe/Moscow:20270505T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:1a07b4513a905ffb19c1@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270505T133000
+DTEND;TZID=Europe/Moscow:20270505T150000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:3ed1e22f48f302501b54@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270506T094000
+DTEND;TZID=Europe/Moscow:20270506T111000
+SUMMARY:Теория и методика работы в дополнит
+ ельном образовании (Практика)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4637f94e8e6267079a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270506T112000
+DTEND;TZID=Europe/Moscow:20270506T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:84f8fcd3637aae4f10a7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270506T133000
+DTEND;TZID=Europe/Moscow:20270506T150000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5214f47b433d9f10f9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270506T151000
+DTEND;TZID=Europe/Moscow:20270506T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a04786dc851646481d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270508T094000
+DTEND;TZID=Europe/Moscow:20270508T111000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0f6748674d6e40c8a94e@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270508T112000
+DTEND;TZID=Europe/Moscow:20270508T125000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b1fecfea33ef692483@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270508T133000
+DTEND;TZID=Europe/Moscow:20270508T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:ac1c14723ff9fa4df55d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270508T151000
+DTEND;TZID=Europe/Moscow:20270508T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6cf077f742dcdaa73810@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270510T112000
+DTEND;TZID=Europe/Moscow:20270510T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:502ba4e8d1f262f03671@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270510T133000
+DTEND;TZID=Europe/Moscow:20270510T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:da7950985d725b8dcc47@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270510T151000
+DTEND;TZID=Europe/Moscow:20270510T164000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:c535d057c81b5ffe1916@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270512T112000
+DTEND;TZID=Europe/Moscow:20270512T125000
+SUMMARY:Методика обучения (безопасность жиз
+ недеятельности) (Лабораторная)
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:8f79b8345ab8c4f472a3@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270512T133000
+DTEND;TZID=Europe/Moscow:20270512T162500
+SUMMARY:‼️ Проектирование дополнительных 
+ образовательных программ по БЖ и основа
+ м военного дела (Зачёт с оценкой (устно))
+LOCATION:корп. 29\, ауд. 59\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:4096576c4a424ca008ee@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270513T094000
+DTEND;TZID=Europe/Moscow:20270513T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b228cf0eb3fbfbeab19b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270513T112000
+DTEND;TZID=Europe/Moscow:20270513T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:214b6b333907012b9f5b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270513T133000
+DTEND;TZID=Europe/Moscow:20270513T150000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:d40a917aeaf3a688a979@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270513T151000
+DTEND;TZID=Europe/Moscow:20270513T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf1b3fd0f38bc86c9d5@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270515T094000
+DTEND;TZID=Europe/Moscow:20270515T111000
+SUMMARY:Основы пожарной безопасности (Практ
+ ика)
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:b3deed106dbef591de0b@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270515T112000
+DTEND;TZID=Europe/Moscow:20270515T141500
+SUMMARY:‼️ Основы пожарной безопасности (З
+ ачёт с оценкой (устно))
+LOCATION:корп. 29\, ауд. 81\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:5a8400b4a4b34e6f99f7@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270515T151000
+DTEND;TZID=Europe/Moscow:20270515T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:488b533f7f414b6030ed@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270515T165000
+DTEND;TZID=Europe/Moscow:20270515T182000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:7b62324fc9a460570788@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270517T112000
+DTEND;TZID=Europe/Moscow:20270517T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:40f4629e212632b5d54d@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270517T133000
+DTEND;TZID=Europe/Moscow:20270517T150000
+SUMMARY:Психологическая устойчивость в опа
+ сных ситуациях (Практика)
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:f173d186619f27e57204@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270520T094000
+DTEND;TZID=Europe/Moscow:20270520T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:9870e53fb5a6167bae1c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270520T112000
+DTEND;TZID=Europe/Moscow:20270520T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:f95478b0b61edacc2d4a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270520T133000
+DTEND;TZID=Europe/Moscow:20270520T150000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a14404be0614464419c9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270520T151000
+DTEND;TZID=Europe/Moscow:20270520T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:85b16da9ed49f48e6228@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270522T094000
+DTEND;TZID=Europe/Moscow:20270522T111000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c96caf94f9f0d2807a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270522T112000
+DTEND;TZID=Europe/Moscow:20270522T125000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:3191755ab4ea058a9c41@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270522T133000
+DTEND;TZID=Europe/Moscow:20270522T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:55c40460be5e4e0b2290@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270522T151000
+DTEND;TZID=Europe/Moscow:20270522T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:f500698f7932ac6002ba@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270524T112000
+DTEND;TZID=Europe/Moscow:20270524T125000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:03ac77876dd6fdc5fb96@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270524T133000
+DTEND;TZID=Europe/Moscow:20270524T162500
+SUMMARY:‼️ Психологическая устойчивость в 
+ опасных ситуациях (Зачёт с оценкой (устн
+ о))
+LOCATION:корп. 29\, ауд. 72\, Пр. Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=16327
+END:VEVENT
+BEGIN:VEVENT
+UID:8304d97dea9c5fc9035c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270527T094000
+DTEND;TZID=Europe/Moscow:20270527T111000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0ba7c6e0c51b5e67e9@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270527T112000
+DTEND;TZID=Europe/Moscow:20270527T125000
+SUMMARY:Учебная практика (предметно-содержа
+ тельная) (Лабораторная)
+LOCATION:корп. 29\, ауд. 45а\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6239e21f73bef13ce73a@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270527T133000
+DTEND;TZID=Europe/Moscow:20270527T150000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b4b40737e98c0c0f83@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270527T151000
+DTEND;TZID=Europe/Moscow:20270527T164000
+SUMMARY:Основы здорового образа жизни (Прак
+ тика)
+LOCATION:корп. 29\, ауд. 86\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:6db22eb77fd221d94637@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270528T112000
+DTEND;TZID=Europe/Moscow:20270528T122500
+SUMMARY:‼️ Основы здорового образа жизни (З
+ ачёт (устно))
+LOCATION:корп. 29\, ауд. 87\, Пр. Стачек\, д. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:ce66145b66a25db29752@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270529T094000
+DTEND;TZID=Europe/Moscow:20270529T111000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6e6c80b3b54c33ac1696@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270529T112000
+DTEND;TZID=Europe/Moscow:20270529T125000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:41d2281495365bc49c3c@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270529T133000
+DTEND;TZID=Europe/Moscow:20270529T150000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:70e649c49188847dd723@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270529T151000
+DTEND;TZID=Europe/Moscow:20270529T164000
+SUMMARY:Самооборона (Лабораторная)
+LOCATION:корп. 29\, ауд. 88 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:1edb3befc025b7b6b775@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270531T094000
+DTEND;TZID=Europe/Moscow:20270531T111000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+BEGIN:VEVENT
+UID:6640520009056a030a45@raspisanie
+DTSTAMP:20261205T125337Z
+DTSTART;TZID=Europe/Moscow:20270531T112000
+DTEND;TZID=Europe/Moscow:20270531T122000
+SUMMARY:‼️ Физическая культура и спорт (эле
+ ктивная дисциплина) (Зачёт (устно))
+LOCATION:корп. 29\, ауд. 90 - спортивный зал\, Пр. 
+ Стачек\, д. 30
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=10511
+END:VEVENT
+END:VCALENDAR

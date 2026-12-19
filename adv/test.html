@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Адвент-игры — проверка</title><link rel="stylesheet" href="../style.css">
+<style>body{font-family:AppInter,system-ui,sans-serif;padding:16px}button{margin:4px}</style></head>
+<body>
+<!-- страница для проверки игр: test.html?g=snow&lang=zh&theme=dark&accent=%23e5484d&auto=1 -->
+<div id="list"></div>
+<script src="games.js"></script>
+<script>
+var P=new URLSearchParams(location.search), NAMES=["snow","mand","slice","sleigh","tree","chimney","run"];
+if(P.get("theme")) document.documentElement.setAttribute("data-theme",P.get("theme"));
+if(P.get("accent")){ document.documentElement.style.setProperty("--accent",P.get("accent")); document.documentElement.style.setProperty("--accent-soft",P.get("accent")+"22"); }
+var lang=P.get("lang")||"ru", left=NAMES.length;
+NAMES.forEach(function(n){ var s=document.createElement("script"); s.src="g-"+n+".js?"+Date.now(); s.onload=s.onerror=function(){ if(--left===0) ready(); }; document.head.appendChild(s); });
+function play(n){ advPlay(n,{lang:lang,best:+(localStorage.getItem("best_"+n)||0),onBest:function(b){localStorage.setItem("best_"+n,b);}}); }
+function ready(){ document.getElementById("list").innerHTML=NAMES.map(function(n){return ADVG[n]?'<button onclick="play(\''+n+'\')">'+ADVG[n].title.ru+'</button>':'<button disabled>'+n+' (нет)</button>';}).join("");
+  if(P.get("g")){ play(P.get("g")); if(P.get("auto")) setTimeout(function(){ var b=document.querySelector('.agpanel button[data-a=go]'); b&&b.click(); },300); } }
+</script></body></html>

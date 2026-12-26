@@ -1,0 +1,656 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//raspisanie//herzen//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:МиЭ-2 · Расписание
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:97eedf529b59642960b4@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261127T133000
+DTEND;TZID=Europe/Moscow:20261127T150000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:8c663561ebc8e1fe9a16@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261127T151000
+DTEND;TZID=Europe/Moscow:20261127T164000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5f26086b4b6d213b10@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261127T165000
+DTEND;TZID=Europe/Moscow:20261127T182000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:53635f4190f699684ce2@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261128T112000
+DTEND;TZID=Europe/Moscow:20261128T125000
+SUMMARY:Экономика труда (Практика)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0ef02a0cac3aca643144@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261128T133000
+DTEND;TZID=Europe/Moscow:20261128T150000
+SUMMARY:Экономика труда (Практика)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f367cf490a0d1bdc98fa@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261201T112000
+DTEND;TZID=Europe/Moscow:20261201T125000
+SUMMARY:Управление брендом организации (Пра
+ ктика)
+LOCATION:корп. 40\, ауд. 103\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40255
+END:VEVENT
+BEGIN:VEVENT
+UID:a4da10ed50105617fe4f@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261201T133000
+DTEND;TZID=Europe/Moscow:20261201T150000
+SUMMARY:Управление брендом организации (Пра
+ ктика)
+LOCATION:корп. 40\, ауд. 103\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40255
+END:VEVENT
+BEGIN:VEVENT
+UID:863572925ae35a7b9e07@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261203T151000
+DTEND;TZID=Europe/Moscow:20261203T164000
+SUMMARY:Современный документооборот и доку
+ ментированная отчётность организации (
+ Практика)
+LOCATION:корп. 40\, ауд. 406\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=34142
+END:VEVENT
+BEGIN:VEVENT
+UID:d37ba8f75dd8eccc817a@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261203T165000
+DTEND;TZID=Europe/Moscow:20261203T182000
+SUMMARY:Современный документооборот и доку
+ ментированная отчётность организации (
+ Практика)
+LOCATION:корп. 40\, ауд. 406\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=34142
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2589b6e6e1a5f6e104@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261204T133000
+DTEND;TZID=Europe/Moscow:20261204T150000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:59e47c4f1acb85191c21@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261204T151000
+DTEND;TZID=Europe/Moscow:20261204T164000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:529ad707e0d416dff504@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261204T165000
+DTEND;TZID=Europe/Moscow:20261204T182000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:47e33ac1f8a9c998b3ab@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261205T112000
+DTEND;TZID=Europe/Moscow:20261205T125000
+SUMMARY:Экономика труда (Практика)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:945cf59df97f2362fc39@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261205T133000
+DTEND;TZID=Europe/Moscow:20261205T150000
+SUMMARY:Экономика труда (Практика)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:9011f91bfbb7a4a24496@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261211T133000
+DTEND;TZID=Europe/Moscow:20261211T150000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:031586fd4300391975d7@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261211T151000
+DTEND;TZID=Europe/Moscow:20261211T164000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:6bf4d18fe6eaf1d1fb7d@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261212T112000
+DTEND;TZID=Europe/Moscow:20261212T125000
+SUMMARY:Экономика труда (Практика)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e24db615cdb6a09e150c@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261212T130000
+DTEND;TZID=Europe/Moscow:20261212T141500
+SUMMARY:‼️ Экономика труда (Зачёт (устно))
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5af113c60bf54a4ce1d7@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261217T094000
+DTEND;TZID=Europe/Moscow:20261217T111000
+SUMMARY:Экономика организации (Лекция)
+LOCATION:корп. 40\, ауд. 103\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=31529
+END:VEVENT
+BEGIN:VEVENT
+UID:fa7c52e9999ea75bb91d@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261217T112000
+DTEND;TZID=Europe/Moscow:20261217T125000
+SUMMARY:Экономика организации (Лекция)
+LOCATION:корп. 40\, ауд. 103\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=31529
+END:VEVENT
+BEGIN:VEVENT
+UID:d5909bf6a127062dd2cd@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261217T130000
+DTEND;TZID=Europe/Moscow:20261217T150000
+SUMMARY:‼️ Современный документооборот и д
+ окументированная отчётность организац
+ ии (Зачёт с оценкой (устно))
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=34142
+END:VEVENT
+BEGIN:VEVENT
+UID:d43a3de18a25724081bc@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261218T133000
+DTEND;TZID=Europe/Moscow:20261218T150000
+SUMMARY:Социально-экономическая статистика
+  (Практика)
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:20932b62c976ca153a96@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261218T151000
+DTEND;TZID=Europe/Moscow:20261218T162500
+SUMMARY:‼️ Социально-экономическая статис
+ тика (Зачёт (устно))
+LOCATION:корп. 40\, ауд. 206\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=6975
+END:VEVENT
+BEGIN:VEVENT
+UID:fd495f7fb298dbbdac34@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261221T094000
+DTEND;TZID=Europe/Moscow:20261221T111000
+SUMMARY:Экономика организации (Лекция)
+LOCATION:корп. 40\, ауд. 103\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=31529
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b4914564939d2584e2@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20261221T112000
+DTEND;TZID=Europe/Moscow:20261221T125000
+SUMMARY:Экономика организации (Лекция)
+LOCATION:корп. 40\, ауд. 401\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=31529
+END:VEVENT
+BEGIN:VEVENT
+UID:992cf110cf2b9fa35e9a@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270109T140000
+DTEND;TZID=Europe/Moscow:20270109T150000
+SUMMARY:Управление брендом организации (Кон
+ сультация)
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40255
+END:VEVENT
+BEGIN:VEVENT
+UID:515555b41646a203dd24@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270109T150000
+DTEND;TZID=Europe/Moscow:20270109T172500
+SUMMARY:‼️ Управление брендом организации 
+ (Экзамен (устно))
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40255
+END:VEVENT
+BEGIN:VEVENT
+UID:925f7c12aef9724d5bb7@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270111T140000
+DTEND;TZID=Europe/Moscow:20270111T164000
+SUMMARY:‼️ Управление брендом организации 
+ (Экзамен (устно))
+LOCATION:корп. 40\, ауд. 204\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40255
+END:VEVENT
+BEGIN:VEVENT
+UID:f33d84ddc95459224108@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270115T123000
+DTEND;TZID=Europe/Moscow:20270115T133000
+SUMMARY:Деньги\, кредит\, банки (Консультация
+ )
+LOCATION:корп. 40\, ауд. 407\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40370
+END:VEVENT
+BEGIN:VEVENT
+UID:05077851cb9ebc31cba3@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270115T133000
+DTEND;TZID=Europe/Moscow:20270115T155500
+SUMMARY:‼️ Деньги\, кредит\, банки (Экзамен (
+ устно))
+LOCATION:корп. 40\, ауд. 407\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40370
+END:VEVENT
+BEGIN:VEVENT
+UID:e360f86dd89a63cb4eff@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270116T090000
+DTEND;TZID=Europe/Moscow:20270116T114000
+SUMMARY:‼️ Деньги\, кредит\, банки (Экзамен (
+ устно))
+LOCATION:корп. 40\, ауд. 407\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=40370
+END:VEVENT
+BEGIN:VEVENT
+UID:8212fd0bedd54b38a29e@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270202T151000
+DTEND;TZID=Europe/Moscow:20270202T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:607200fb396726cc237b@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270205T151000
+DTEND;TZID=Europe/Moscow:20270205T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:2c5cb6bb65d6169d2260@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270206T094000
+DTEND;TZID=Europe/Moscow:20270206T111000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:1750bbd0e38e40657d40@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270206T112000
+DTEND;TZID=Europe/Moscow:20270206T125000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba05a771f22698cb73c@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270208T133000
+DTEND;TZID=Europe/Moscow:20270208T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:0c98029bb2acb4e6e1a7@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270208T151000
+DTEND;TZID=Europe/Moscow:20270208T164000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:94c3f455c7e30ea762a2@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270209T151000
+DTEND;TZID=Europe/Moscow:20270209T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:ad0c53a6dd56d1a2f296@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270211T133000
+DTEND;TZID=Europe/Moscow:20270211T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:8c21151f6619dd9d4ca2@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270211T151000
+DTEND;TZID=Europe/Moscow:20270211T164000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:ddead5201b2af0a26a30@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270212T151000
+DTEND;TZID=Europe/Moscow:20270212T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:69fb6ac4c2114d52c54e@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270213T094000
+DTEND;TZID=Europe/Moscow:20270213T111000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:061172874e67f98113da@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270213T112000
+DTEND;TZID=Europe/Moscow:20270213T125000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:3340b1349de466742d6c@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270215T133000
+DTEND;TZID=Europe/Moscow:20270215T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:cf9ca7661d7f176d4f35@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270215T151000
+DTEND;TZID=Europe/Moscow:20270215T164000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:fc8ab909522c9b3be20d@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270216T151000
+DTEND;TZID=Europe/Moscow:20270216T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:655c0ceb9a5f7039b3b4@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270218T133000
+DTEND;TZID=Europe/Moscow:20270218T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:999c1bbac75f1c379c7a@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270218T151000
+DTEND;TZID=Europe/Moscow:20270218T164000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:9eeb9c8526167dbde173@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270219T151000
+DTEND;TZID=Europe/Moscow:20270219T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:cd54277dc4a65a8f1b2e@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270220T094000
+DTEND;TZID=Europe/Moscow:20270220T111000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:00e11a437cb2b8ecf196@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270220T112000
+DTEND;TZID=Europe/Moscow:20270220T125000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:967199a681d4a7d55883@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270222T133000
+DTEND;TZID=Europe/Moscow:20270222T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:813dd7c049bb042bd1d5@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270222T151000
+DTEND;TZID=Europe/Moscow:20270222T164000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:a0720ea792b04b518fa8@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270225T133000
+DTEND;TZID=Europe/Moscow:20270225T150000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Практика)
+LOCATION:корп. 40\, ауд. 309\, ул. Черняховского\, 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0c9999b189de2a2a99@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270226T151000
+DTEND;TZID=Europe/Moscow:20270226T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad9ca662fe2e69617cf@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270227T094000
+DTEND;TZID=Europe/Moscow:20270227T111000
+SUMMARY:Нормативно-правовые основы професс
+ иональной деятельности (Лекция)
+LOCATION:Онлайн\, дистанционно
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=38529
+END:VEVENT
+BEGIN:VEVENT
+UID:6500521e09d53194dc01@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270302T151000
+DTEND;TZID=Europe/Moscow:20270302T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:4a46a6d7f0b014069518@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270305T151000
+DTEND;TZID=Europe/Moscow:20270305T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:aaab0c2800074c716f06@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270309T151000
+DTEND;TZID=Europe/Moscow:20270309T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7386c41e882ac3b53b@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270312T151000
+DTEND;TZID=Europe/Moscow:20270312T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:d90816746a22a72a3ce8@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270316T151000
+DTEND;TZID=Europe/Moscow:20270316T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:95b8662567f50dbf0f66@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270319T151000
+DTEND;TZID=Europe/Moscow:20270319T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:e60cc580c41cb2d23c1f@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270323T151000
+DTEND;TZID=Europe/Moscow:20270323T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:71e8197b90761821111e@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270326T151000
+DTEND;TZID=Europe/Moscow:20270326T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+BEGIN:VEVENT
+UID:4ccdbf9c1bd5a53eea49@raspisanie
+DTSTAMP:20261226T131243Z
+DTSTART;TZID=Europe/Moscow:20270330T151000
+DTEND;TZID=Europe/Moscow:20270330T164000
+SUMMARY:Физическая культура и спорт (электи
+ вная дисциплина) (Практика)
+LOCATION:спортивный зал\, зал 2
+DESCRIPTION:Moodle: https://moodle.herzen.spb.ru/course/view.php?id=21161
+END:VEVENT
+END:VCALENDAR

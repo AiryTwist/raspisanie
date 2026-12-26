@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Открытки адвента — проверка</title>
+<style>
+@font-face{font-family:"AppInter";font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/inter-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"AppInter";font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/inter-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2010-2015,U+2026,U+2030,U+203A-203B,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+body{margin:0;padding:20px;background:#eee;font:14px AppInter,system-ui,sans-serif}
+.ctl{margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+figure{margin:0}img{width:100%;display:block;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+figcaption{padding:4px 2px;color:#555}
+</style></head><body>
+<div class="ctl">Акцент: <input type="color" id="acc" value="#17855a"> <button id="go">Перерисовать</button></div>
+<div class="grid" id="grid"></div>
+<script src="./days.js"></script>
+<script src="./share.js"></script>
+<script>
+const D = window.ADV_DAYS;
+const longestPred = D.predict.reduce((a, b) => b[0].length > a[0].length ? b : a);
+const CASES = [
+  ["pred", 31, l => longestPred[l === "ru" ? 0 : 1]],
+  ["recipe", 27, l => D.recipes[27][l]],
+  ["film", 5, l => D.films[5][l]],
+  ["act", 4, l => D.acts[4][l]]
+];
+window.advOut = {};
+async function render(){
+  const accent = document.getElementById("acc").value, grid = document.getElementById("grid");
+  grid.innerHTML = "";
+  for (const lang of ["ru", "zh"]) for (const [kind, day, get] of CASES){
+    const blob = await window.advCard({ kind, lang, day, accent, data: get(lang), labels: { footer: "Расписание · 课程表" } });
+    const url = URL.createObjectURL(blob), name = `${kind}-${lang}`;
+    window.advOut[name] = await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
+    grid.insertAdjacentHTML("beforeend", `<figure><img src="${url}" alt=""><figcaption>${name} · день ${day}</figcaption></figure>`);
+  }
+  window.advDone = true;
+}
+document.getElementById("go").onclick = render;
+render();
+</script>
+</body></html>

@@ -1,0 +1,2047 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//raspisanie//herzen//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:8304 · Расписание
+X-WR-TIMEZONE:Europe/Samara
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VTIMEZONE
+TZID:Europe/Samara
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0400
+TZOFFSETTO:+0400
+TZNAME:SAMT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0b4bf160736b626e557a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261203T151500
+DTEND;TZID=Europe/Samara:20261203T165000
+SUMMARY:Элективные курсы по физической куль
+ туре и спорту (Другое)
+LOCATION:ауд. 1\, корпус 25
+END:VEVENT
+BEGIN:VEVENT
+UID:f7755d015fd0ac3d8e27@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261204T080000
+DTEND;TZID=Europe/Samara:20261204T093500
+SUMMARY:Трудовое право (Практика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:ace3dc551327727369f3@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261204T094500
+DTEND;TZID=Europe/Samara:20261204T112000
+SUMMARY:Трудовое право (Практика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c17ba438da1987352ecc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261204T113000
+DTEND;TZID=Europe/Samara:20261204T130500
+SUMMARY:Правовые системы современности (Пра
+ ктика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:47b09ed02fa2b3555ff2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261204T133000
+DTEND;TZID=Europe/Samara:20261204T150500
+SUMMARY:Правовые системы современности (Пра
+ ктика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:820a51e8c9693b76d1ef@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261205T080000
+DTEND;TZID=Europe/Samara:20261205T093500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f076761bfe42f3114c2f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261205T094500
+DTEND;TZID=Europe/Samara:20261205T112000
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:92f09e51a25f3db6cf0d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261207T080000
+DTEND;TZID=Europe/Samara:20261207T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:13c71a3e5d6487714a28@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261207T094500
+DTEND;TZID=Europe/Samara:20261207T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d093362ff8ca092d6592@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261207T113000
+DTEND;TZID=Europe/Samara:20261207T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9162ee43bc0d1e94379e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261207T133000
+DTEND;TZID=Europe/Samara:20261207T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:af6300305059657dc510@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261208T080000
+DTEND;TZID=Europe/Samara:20261208T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:041853e4a202ae9043ba@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261208T094500
+DTEND;TZID=Europe/Samara:20261208T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5a270b75643de180d69a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261208T113000
+DTEND;TZID=Europe/Samara:20261208T130500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:cca4f0729be63a398317@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261208T133000
+DTEND;TZID=Europe/Samara:20261208T150500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:05a92d34082447b68c04@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261210T151500
+DTEND;TZID=Europe/Samara:20261210T165000
+SUMMARY:Элективные курсы по физической куль
+ туре и спорту (Другое)
+LOCATION:ауд. 1\, корпус 25
+END:VEVENT
+BEGIN:VEVENT
+UID:f4013b4793faad43c668@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261212T080000
+DTEND;TZID=Europe/Samara:20261212T093500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a7bd388e62a6ea6c95@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261212T094500
+DTEND;TZID=Europe/Samara:20261212T112000
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:734b3865d3196a7eaf51@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261214T113000
+DTEND;TZID=Europe/Samara:20261214T130500
+SUMMARY:Право социального обеспечения (Прак
+ тика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fb0fd804248c62f6dc12@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261214T133000
+DTEND;TZID=Europe/Samara:20261214T150500
+SUMMARY:Право социального обеспечения (Прак
+ тика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7f9c56aacbd30e7341e4@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261215T080000
+DTEND;TZID=Europe/Samara:20261215T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9f83b3bd2cbf8bb6ef92@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261215T094500
+DTEND;TZID=Europe/Samara:20261215T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:bbaa9498683cf29a4376@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261215T113000
+DTEND;TZID=Europe/Samara:20261215T130500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:e11fbd3ee27c1c5aa488@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261215T133000
+DTEND;TZID=Europe/Samara:20261215T150500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf5b0bb7dd2d0c0309e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261216T080000
+DTEND;TZID=Europe/Samara:20261216T093500
+SUMMARY:Трудовое право (Практика)
+LOCATION:ауд. 308\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:32a6345deeb9d533c56f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261216T094500
+DTEND;TZID=Europe/Samara:20261216T112000
+SUMMARY:Трудовое право (Практика)
+LOCATION:ауд. 308\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7134725080be12eb47@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261217T151500
+DTEND;TZID=Europe/Samara:20261217T165000
+SUMMARY:Элективные курсы по физической куль
+ туре и спорту (Другое)
+LOCATION:ауд. 1\, корпус 25
+END:VEVENT
+BEGIN:VEVENT
+UID:3cd686eba3ba8c8c5572@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261218T080000
+DTEND;TZID=Europe/Samara:20261218T093500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee66a55df66d5ef25dc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261218T094500
+DTEND;TZID=Europe/Samara:20261218T112000
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:2a444963e84fb7173f25@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261219T080000
+DTEND;TZID=Europe/Samara:20261219T093500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:a06d61aa8d47c3e88b62@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261219T094500
+DTEND;TZID=Europe/Samara:20261219T112000
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:af0ee57170da531b59cb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261221T080000
+DTEND;TZID=Europe/Samara:20261221T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:b3be116c8e31a8c5492b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261221T094500
+DTEND;TZID=Europe/Samara:20261221T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f014b954fcda76ed6b3e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261221T113000
+DTEND;TZID=Europe/Samara:20261221T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:207cacd4ecc6afa20865@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261221T133000
+DTEND;TZID=Europe/Samara:20261221T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:7827a07318f29598f4c0@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261222T080000
+DTEND;TZID=Europe/Samara:20261222T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:44cde3b9090c32c7820d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261222T094500
+DTEND;TZID=Europe/Samara:20261222T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:849c56fc5370f385117a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261222T113000
+DTEND;TZID=Europe/Samara:20261222T130500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:e811e893ea3768a0150f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261222T133000
+DTEND;TZID=Europe/Samara:20261222T150500
+SUMMARY:Уголовное право (Практика)
+LOCATION:ауд. 506\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b575c4bc0e548b08c040@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261223T113000
+DTEND;TZID=Europe/Samara:20261223T130500
+SUMMARY:Правовые системы современности (Кур
+ совые работы/проекты)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c500d115b602880b35@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261223T133000
+DTEND;TZID=Europe/Samara:20261223T150500
+SUMMARY:Правовые системы современности (Кур
+ совые работы/проекты)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:51f192595d2ebcfd9731@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261224T113000
+DTEND;TZID=Europe/Samara:20261224T130500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:051c5d8243ea0bfc7d42@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261224T133000
+DTEND;TZID=Europe/Samara:20261224T150500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:dbaeb692598a310a0aac@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261224T151500
+DTEND;TZID=Europe/Samara:20261224T165000
+SUMMARY:Элективные курсы по физической куль
+ туре и спорту (Другое)
+LOCATION:ауд. 1\, корпус 25
+END:VEVENT
+BEGIN:VEVENT
+UID:1d944a4a713e7ebbdb78@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261226T080000
+DTEND;TZID=Europe/Samara:20261226T093500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:65794ebe8303f2310e16@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261226T094500
+DTEND;TZID=Europe/Samara:20261226T112000
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:09fa21644928fc488e0e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261229T080000
+DTEND;TZID=Europe/Samara:20261229T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:6b24ba6d3bdc54a314cc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261229T094500
+DTEND;TZID=Europe/Samara:20261229T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5e63e83d0b2a1154fe1b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20261230T094500
+DTEND;TZID=Europe/Samara:20261230T112000
+SUMMARY:Прокурорский надзор (Консультация)
+LOCATION:Онлайн\, дистанционно
+END:VEVENT
+BEGIN:VEVENT
+UID:e15323ad7b776b323fc2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270112T113000
+DTEND;TZID=Europe/Samara:20270112T150500
+SUMMARY:‼️ Прокурорский надзор (Экзамен)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:3f82aa18b7b07eba4ba5@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270113T094500
+DTEND;TZID=Europe/Samara:20270113T112000
+SUMMARY:Экологическое право (Консультация)
+LOCATION:Онлайн\, дистанционно
+END:VEVENT
+BEGIN:VEVENT
+UID:dca1ab5f5ed907c50027@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270116T094500
+DTEND;TZID=Europe/Samara:20270116T130500
+SUMMARY:‼️ Экологическое право (Экзамен)
+LOCATION:ауд. 411\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5c29fa30fab818545d3a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270118T080000
+DTEND;TZID=Europe/Samara:20270118T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:a919c10ecb0df106876d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270118T094500
+DTEND;TZID=Europe/Samara:20270118T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:a8383f7fc15c479fba57@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270118T113000
+DTEND;TZID=Europe/Samara:20270118T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d86ee68b2aefcbac88f3@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270118T133000
+DTEND;TZID=Europe/Samara:20270118T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:36b80ab86d6c0cf08305@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270119T094500
+DTEND;TZID=Europe/Samara:20270119T112000
+SUMMARY:Семейное право (Консультация)
+LOCATION:Онлайн\, дистанционно
+END:VEVENT
+BEGIN:VEVENT
+UID:4253031c20291d14d31f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270122T094500
+DTEND;TZID=Europe/Samara:20270122T130500
+SUMMARY:‼️ Семейное право (Экзамен)
+LOCATION:ауд. 402\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:bfbb5802106af3570e7b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270123T080000
+DTEND;TZID=Europe/Samara:20270123T093500
+SUMMARY:Правовые системы современности (Кон
+ сультация)
+LOCATION:Онлайн\, дистанционно
+END:VEVENT
+BEGIN:VEVENT
+UID:f32fa2f959636ff5c7a6@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270125T080000
+DTEND;TZID=Europe/Samara:20270125T112000
+SUMMARY:‼️ Правовые системы современности 
+ (Экзамен)
+LOCATION:ауд. 403\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f6df0ba8e92151e0356e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270128T094500
+DTEND;TZID=Europe/Samara:20270128T112000
+SUMMARY:Право социального обеспечения (Конс
+ ультация)
+LOCATION:Онлайн\, дистанционно
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6db6b3ceb7aefee85f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270130T133000
+DTEND;TZID=Europe/Samara:20270130T165000
+SUMMARY:‼️ Право социального обеспечения (
+ Экзамен)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c22b774ff79ce21ed95d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270208T080000
+DTEND;TZID=Europe/Samara:20270208T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc0ccfe7b6a1f13f3fb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270208T094500
+DTEND;TZID=Europe/Samara:20270208T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:e92ffd1c215f1f4c22a2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270210T080000
+DTEND;TZID=Europe/Samara:20270210T093500
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:0be7042445fa1c23c942@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270210T094500
+DTEND;TZID=Europe/Samara:20270210T112000
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c4d6257740d478b7f100@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270210T113000
+DTEND;TZID=Europe/Samara:20270210T130500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5017428e161f9b3643@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270210T133000
+DTEND;TZID=Europe/Samara:20270210T150500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:eb70fe128fae908864ea@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270211T080000
+DTEND;TZID=Europe/Samara:20270211T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:55c43f1b5b8c329a2c21@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270211T094500
+DTEND;TZID=Europe/Samara:20270211T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:0013c750bad790f17eef@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270211T113000
+DTEND;TZID=Europe/Samara:20270211T130500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:521fea1f350d7f2eaf6c@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270211T133000
+DTEND;TZID=Europe/Samara:20270211T150500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:23283b16760907ef68b2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270212T080000
+DTEND;TZID=Europe/Samara:20270212T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a20b829e4d236c892f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270212T094500
+DTEND;TZID=Europe/Samara:20270212T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:df9d79678a744c39319f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270212T113000
+DTEND;TZID=Europe/Samara:20270212T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:314ca313c32213b65960@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270212T133000
+DTEND;TZID=Europe/Samara:20270212T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:86014614400fdffbe692@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270215T080000
+DTEND;TZID=Europe/Samara:20270215T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:404719e143820435f167@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270215T094500
+DTEND;TZID=Europe/Samara:20270215T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9749fb56ea0a908aa1a6@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270215T113000
+DTEND;TZID=Europe/Samara:20270215T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:25db030b3687b6995f1f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270215T133000
+DTEND;TZID=Europe/Samara:20270215T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:38a15fb9fa2d450786ec@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270219T080000
+DTEND;TZID=Europe/Samara:20270219T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8853709fdb26dbb507@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270219T094500
+DTEND;TZID=Europe/Samara:20270219T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:678ff08bb11cac27a6e8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270219T113000
+DTEND;TZID=Europe/Samara:20270219T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4d7196fb6def86945d6b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270219T133000
+DTEND;TZID=Europe/Samara:20270219T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:110237e8f032ffc12df2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270224T080000
+DTEND;TZID=Europe/Samara:20270224T093500
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:df8e8aa4b2b7486437a7@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270224T094500
+DTEND;TZID=Europe/Samara:20270224T112000
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7467df7af26a54897503@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270224T113000
+DTEND;TZID=Europe/Samara:20270224T130500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb406f8e8362b94cc70@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270224T133000
+DTEND;TZID=Europe/Samara:20270224T150500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:983f8b2407a3c4064a82@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270225T113000
+DTEND;TZID=Europe/Samara:20270225T130500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4a5f31ddfdfacfade059@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270225T133000
+DTEND;TZID=Europe/Samara:20270225T150500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:0d99dda4f42b36accea0@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270226T080000
+DTEND;TZID=Europe/Samara:20270226T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0f267751d42b8e4568@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270226T094500
+DTEND;TZID=Europe/Samara:20270226T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5c523b21d2c7b559a2c8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270226T113000
+DTEND;TZID=Europe/Samara:20270226T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1211005e6df296f0ebec@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270226T133000
+DTEND;TZID=Europe/Samara:20270226T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:46f412296c540d8a2e02@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270301T080000
+DTEND;TZID=Europe/Samara:20270301T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdf3b7baefa8fff4480@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270301T094500
+DTEND;TZID=Europe/Samara:20270301T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:987b0d2f5c8a0aa1a5cf@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270301T113000
+DTEND;TZID=Europe/Samara:20270301T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:277d06c2e9a0120b1fa8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270301T133000
+DTEND;TZID=Europe/Samara:20270301T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c7ec136ab09fd7481b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270303T080000
+DTEND;TZID=Europe/Samara:20270303T093500
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fa5248ca818b397fd80c@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270303T094500
+DTEND;TZID=Europe/Samara:20270303T112000
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e7148a758470f81617@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270303T113000
+DTEND;TZID=Europe/Samara:20270303T130500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:25c2f5625e2500e3d277@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270303T133000
+DTEND;TZID=Europe/Samara:20270303T150500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b56c947d0c2004fc5b48@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270304T080000
+DTEND;TZID=Europe/Samara:20270304T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:83d3c99e52c660e3eed1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270304T094500
+DTEND;TZID=Europe/Samara:20270304T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:ea6d271d80e835800fe6@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270304T113000
+DTEND;TZID=Europe/Samara:20270304T130500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:927004475034441af187@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270304T133000
+DTEND;TZID=Europe/Samara:20270304T150500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe1b4812752bab7b381@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270305T080000
+DTEND;TZID=Europe/Samara:20270305T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7a712e248e920371e880@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270305T094500
+DTEND;TZID=Europe/Samara:20270305T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d2d62674903557e774e7@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270305T113000
+DTEND;TZID=Europe/Samara:20270305T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b011a0a0ccf930a774@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270305T133000
+DTEND;TZID=Europe/Samara:20270305T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:e96999963d4b0dbaf278@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270306T080000
+DTEND;TZID=Europe/Samara:20270306T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:0cfead22dd53e95b8b79@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270306T094500
+DTEND;TZID=Europe/Samara:20270306T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:77644a6b06308826c354@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270306T113000
+DTEND;TZID=Europe/Samara:20270306T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:76e8e08363ec59d67f8a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270306T133000
+DTEND;TZID=Europe/Samara:20270306T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:53b9e890f8b4e9e8c3d8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270310T080000
+DTEND;TZID=Europe/Samara:20270310T093500
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9d282b6347c5961a22@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270310T094500
+DTEND;TZID=Europe/Samara:20270310T112000
+SUMMARY:Криминалистика (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fb0a50e3431b2d402700@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270310T113000
+DTEND;TZID=Europe/Samara:20270310T130500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c8dfacaaa603dc42c17e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270310T133000
+DTEND;TZID=Europe/Samara:20270310T150500
+SUMMARY:Информационные технологии в юридич
+ еской деятельности (Лекция)
+LOCATION:ауд. 509\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d02fc6c565f8cb8f3c2d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270311T080000
+DTEND;TZID=Europe/Samara:20270311T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fd3e4845249ee60863ae@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270311T094500
+DTEND;TZID=Europe/Samara:20270311T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:32ce226bfb6ecd9fc2a2@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270311T113000
+DTEND;TZID=Europe/Samara:20270311T130500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c575e6a159a35e7d7da5@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270311T133000
+DTEND;TZID=Europe/Samara:20270311T150500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f95d710e9f304ff221cf@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T080000
+DTEND;TZID=Europe/Samara:20270312T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f2670733c5084f849a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T094500
+DTEND;TZID=Europe/Samara:20270312T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:8e69d55803155c7c04b0@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T113000
+DTEND;TZID=Europe/Samara:20270312T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:200092edf7aebcb08113@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T133000
+DTEND;TZID=Europe/Samara:20270312T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:60d210793107a61869e9@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T184500
+DTEND;TZID=Europe/Samara:20270312T201500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:bb30ae5f22195e2b71cc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270312T202500
+DTEND;TZID=Europe/Samara:20270312T215500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9d7968d9d837e859fe@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270313T080000
+DTEND;TZID=Europe/Samara:20270313T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb18b4198f5b015a309@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270313T094500
+DTEND;TZID=Europe/Samara:20270313T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:62c2f077a5ca542f5d45@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270313T113000
+DTEND;TZID=Europe/Samara:20270313T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5769910172744c073ead@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270313T133000
+DTEND;TZID=Europe/Samara:20270313T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c925d9b86f3402c0e8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270315T080000
+DTEND;TZID=Europe/Samara:20270315T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d92b43fa976b4fd26e32@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270315T094500
+DTEND;TZID=Europe/Samara:20270315T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:6754500bf2fea782972a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270315T113000
+DTEND;TZID=Europe/Samara:20270315T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:645ee4805ee8d6225d56@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270315T133000
+DTEND;TZID=Europe/Samara:20270315T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:76ec0cecc268d5736420@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270318T080000
+DTEND;TZID=Europe/Samara:20270318T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d232c7892889e3368ffe@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270318T094500
+DTEND;TZID=Europe/Samara:20270318T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f974f0019a86ebbb3c1b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270318T113000
+DTEND;TZID=Europe/Samara:20270318T130500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a1a4b544a414df88d3@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270318T133000
+DTEND;TZID=Europe/Samara:20270318T150500
+SUMMARY:Уголовное право (Лекция)
+LOCATION:ауд. 601\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c23217d5d3e1e8d3a1d8@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T080000
+DTEND;TZID=Europe/Samara:20270319T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:196e260db737eb636aeb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T094500
+DTEND;TZID=Europe/Samara:20270319T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4de663847bc1685639a6@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T113000
+DTEND;TZID=Europe/Samara:20270319T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c846c6500c80bcb57653@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T133000
+DTEND;TZID=Europe/Samara:20270319T150500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:41bd0ca053b6985a97a5@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T184500
+DTEND;TZID=Europe/Samara:20270319T201500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:34622dda4d6a83f5fd11@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270319T202500
+DTEND;TZID=Europe/Samara:20270319T215500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:5be86a9cf9b7d412c9bf@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270320T080000
+DTEND;TZID=Europe/Samara:20270320T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:853b363d23f868f6a8bc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270320T094500
+DTEND;TZID=Europe/Samara:20270320T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:e3c200f746d794e77330@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270320T113000
+DTEND;TZID=Europe/Samara:20270320T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b0c8c6108864f9c949b0@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270320T133000
+DTEND;TZID=Europe/Samara:20270320T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d759f3c94d6e2cc1fda5@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270326T080000
+DTEND;TZID=Europe/Samara:20270326T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:2102921666f8cd6ea33f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270326T094500
+DTEND;TZID=Europe/Samara:20270326T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3cf96186f0177ed46a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270326T113000
+DTEND;TZID=Europe/Samara:20270326T130500
+SUMMARY:Трудовое право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:eefc7b55dd7f9f3f09ed@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270326T184500
+DTEND;TZID=Europe/Samara:20270326T201500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7f8a655b8d3541ea544b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270326T202500
+DTEND;TZID=Europe/Samara:20270326T215500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:004b137cff21e2b2a775@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270327T080000
+DTEND;TZID=Europe/Samara:20270327T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7f7df4de77569d37ca@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270327T094500
+DTEND;TZID=Europe/Samara:20270327T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d488c52ea6a2ba0f4da4@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270327T113000
+DTEND;TZID=Europe/Samara:20270327T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:be1f61fde78c3e7ac4bb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270327T133000
+DTEND;TZID=Europe/Samara:20270327T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1e44565c3311c7906c41@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270329T080000
+DTEND;TZID=Europe/Samara:20270329T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f030ecf48fe773b2c790@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270329T094500
+DTEND;TZID=Europe/Samara:20270329T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:5c9fb39bb6e295f22454@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270329T113000
+DTEND;TZID=Europe/Samara:20270329T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f3684615478b6429d1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270329T133000
+DTEND;TZID=Europe/Samara:20270329T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:3f5c17cec1653214ec5b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270402T080000
+DTEND;TZID=Europe/Samara:20270402T093500
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4df8e533aba96a7a3838@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270402T094500
+DTEND;TZID=Europe/Samara:20270402T112000
+SUMMARY:Гражданский процесс (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fe8a381a2279723863db@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270402T184500
+DTEND;TZID=Europe/Samara:20270402T201500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:14574cae5468d22d255e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270402T202500
+DTEND;TZID=Europe/Samara:20270402T215500
+SUMMARY:Дипломатическое и консульское прав
+ о (Лекция)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:65950c937f1719d2e80a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270403T080000
+DTEND;TZID=Europe/Samara:20270403T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d6eb9a7b6c1f187ef705@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270403T094500
+DTEND;TZID=Europe/Samara:20270403T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c51f8c57d6311aaaff1d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270403T113000
+DTEND;TZID=Europe/Samara:20270403T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc66a7c1d3cec83b009@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270403T133000
+DTEND;TZID=Europe/Samara:20270403T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1053979b0a411ef58372@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270405T080000
+DTEND;TZID=Europe/Samara:20270405T093500
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c84bee246eaf1b6483a1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270405T094500
+DTEND;TZID=Europe/Samara:20270405T112000
+SUMMARY:Гражданское право (Лекция)
+LOCATION:ауд. 412\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f3bde6d332415bb0d4da@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270409T080000
+DTEND;TZID=Europe/Samara:20270409T093500
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:fd5baf10dc8d8538ed08@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270409T094500
+DTEND;TZID=Europe/Samara:20270409T112000
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:ae524585ec695abd81a1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270410T080000
+DTEND;TZID=Europe/Samara:20270410T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7bfac3339fecbf5913d5@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270410T094500
+DTEND;TZID=Europe/Samara:20270410T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1181fa3abc635bb4bfb4@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270410T113000
+DTEND;TZID=Europe/Samara:20270410T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9930053c391d2b7ebb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270410T133000
+DTEND;TZID=Europe/Samara:20270410T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:49a33b18cfdea29ee904@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270412T080000
+DTEND;TZID=Europe/Samara:20270412T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d93ce71cdb132bb07a94@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270412T094500
+DTEND;TZID=Europe/Samara:20270412T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:365061e78a4e965746af@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270412T113000
+DTEND;TZID=Europe/Samara:20270412T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9a0d4e2d2d21beb4520d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270412T133000
+DTEND;TZID=Europe/Samara:20270412T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b63e88614b4ae67528@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270416T080000
+DTEND;TZID=Europe/Samara:20270416T093500
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:74f6ad8affa7c33b84a1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270416T094500
+DTEND;TZID=Europe/Samara:20270416T112000
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c10f2b4a7ecd6489f1dc@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270417T080000
+DTEND;TZID=Europe/Samara:20270417T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:985b466bcfa89f9e4cef@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270417T094500
+DTEND;TZID=Europe/Samara:20270417T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:c18bd4ed6913ab198efe@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270417T113000
+DTEND;TZID=Europe/Samara:20270417T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:99a36b1e0b97da30512d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270417T133000
+DTEND;TZID=Europe/Samara:20270417T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:8e2ce4d916d5e1ccbf83@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270423T080000
+DTEND;TZID=Europe/Samara:20270423T093500
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4488a97a887aa1bf336f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270423T094500
+DTEND;TZID=Europe/Samara:20270423T112000
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:72ed039eb4205143c905@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270424T080000
+DTEND;TZID=Europe/Samara:20270424T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:a880fff313c933fa204d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270424T094500
+DTEND;TZID=Europe/Samara:20270424T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7834234142bbe9a1eb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270424T113000
+DTEND;TZID=Europe/Samara:20270424T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:d1dfc61af85e45f0412f@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270424T133000
+DTEND;TZID=Europe/Samara:20270424T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:639c3e32cba26611d072@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270426T080000
+DTEND;TZID=Europe/Samara:20270426T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:4f953732b114b4f6cd54@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270426T094500
+DTEND;TZID=Europe/Samara:20270426T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:83756a98236b69384b3b@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270426T113000
+DTEND;TZID=Europe/Samara:20270426T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:bef61434cd587eac44b1@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270426T133000
+DTEND;TZID=Europe/Samara:20270426T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f527a22cb7e6b48963@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270430T080000
+DTEND;TZID=Europe/Samara:20270430T093500
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:68fac844dcaee8d19ee7@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270430T094500
+DTEND;TZID=Europe/Samara:20270430T112000
+SUMMARY:История международного права (Лекци
+ я)
+LOCATION:ауд. 504\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f5ccd1ea87d001bf57d3@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270508T080000
+DTEND;TZID=Europe/Samara:20270508T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e3672bcf1785fc081c@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270508T094500
+DTEND;TZID=Europe/Samara:20270508T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:32c88ca0ec2eed04f61e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270508T113000
+DTEND;TZID=Europe/Samara:20270508T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f791e7e4a9784108fe65@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270508T133000
+DTEND;TZID=Europe/Samara:20270508T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d8e50d2f2861b2b0a4@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270510T080000
+DTEND;TZID=Europe/Samara:20270510T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:5a557de91752b662049a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270510T094500
+DTEND;TZID=Europe/Samara:20270510T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:eacf0e93340f97e46bef@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270510T113000
+DTEND;TZID=Europe/Samara:20270510T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f00a913c5c7153f8b13d@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270510T133000
+DTEND;TZID=Europe/Samara:20270510T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:69df9e6088c6da53120a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270515T080000
+DTEND;TZID=Europe/Samara:20270515T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:04888d8a03d3339df322@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270515T094500
+DTEND;TZID=Europe/Samara:20270515T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:2a201b1ea36bb57ff339@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270515T113000
+DTEND;TZID=Europe/Samara:20270515T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:22af33224722eb87e990@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270515T133000
+DTEND;TZID=Europe/Samara:20270515T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:29325cd30e1909777e38@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270522T080000
+DTEND;TZID=Europe/Samara:20270522T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:48ab578c527699391d81@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270522T094500
+DTEND;TZID=Europe/Samara:20270522T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:f8d7ead948200b1a2318@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270522T113000
+DTEND;TZID=Europe/Samara:20270522T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d6a7463ae803643e70@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270522T133000
+DTEND;TZID=Europe/Samara:20270522T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:1df3a2d138b427f77fd4@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270524T080000
+DTEND;TZID=Europe/Samara:20270524T093500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:28b5fd101523c5429696@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270524T094500
+DTEND;TZID=Europe/Samara:20270524T112000
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:8a4a12f40b8f0b1cc41e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270524T113000
+DTEND;TZID=Europe/Samara:20270524T130500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:92e19d114521d077ba0a@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270524T133000
+DTEND;TZID=Europe/Samara:20270524T150500
+SUMMARY:Военная кафедра (Другое)
+LOCATION:Военная кафедра\, корпус 4
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a63ef6ba2007634d63@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270529T080000
+DTEND;TZID=Europe/Samara:20270529T093500
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:9bdf4d31aeaf0272a2fb@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270529T094500
+DTEND;TZID=Europe/Samara:20270529T112000
+SUMMARY:Криминалистика (Практика)
+LOCATION:ауд. 215\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc35bdc268de747e1e6@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270529T113000
+DTEND;TZID=Europe/Samara:20270529T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:525f901a4f685c6ac7a7@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270529T133000
+DTEND;TZID=Europe/Samara:20270529T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:cc0995a8ff1f11733c16@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270605T113000
+DTEND;TZID=Europe/Samara:20270605T130500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+BEGIN:VEVENT
+UID:a869fed633926834cc7e@raspisanie
+DTSTAMP:20270102T150242Z
+DTSTART;TZID=Europe/Samara:20270605T133000
+DTEND;TZID=Europe/Samara:20270605T150500
+SUMMARY:Гражданское право (Практика)
+LOCATION:ауд. 406\, корпус 24\, ул. Академика Павл
+ ова\, 1г
+END:VEVENT
+END:VCALENDAR
